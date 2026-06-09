@@ -3,7 +3,9 @@
 
 import turtle
 
+t = turtle.Turtle()
+
 for i in range(5):
     angle = int(input("Enter a number: "))
-    turtle.left(angle)
-    turtle.forward(100)
+    t.left(angle)
+    t.forward(100)
